@@ -44,6 +44,15 @@
     "url": "https://asmr.one",
     "updateUrl": "https://api.github.com/repos/rebelonion/echo-asmr-one/releases/latest"
   },
+    {
+    "id": "better_lyrics",
+    "type": "lyrics",
+    "name": "Better Lyrics",
+    "subtitle": "View synchronized lyrics with Better Lyrics on Echo",
+    "iconUrl": "https://raw.githubusercontent.com/saizenasato/echo-betterlyrics-extension/main/assets/icon.png",
+    "url": "https://github.com/saizenasato/echo-betterlyrics-extension",
+    "updateUrl": "https://api.github.com/repos/saizenasato/echo-betterlyrics-extension/releases/latest"
+  },
   {
     "id": "bilibili",
     "type": "music",
