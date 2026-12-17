@@ -1,4 +1,4 @@
 {
-  "secret": "BQAa3hKZOqxXnHyud7BMGjKWwqMmWRgC8ZVXAOBHnJQZyGOLn2JkckXHjaBI7fIto_rP7kT9KLf7jRKzRsyM-nMEAY7s1TUHB9faCIgfA0oA2oBbmfMHfDA5DLFCP5rv9qh5JyQdzs6_KitW",
-  "version": 649
+  "secret": "BQCV6ZRCgwfALkoHZeDkXo_i5v0x7flrnd8Vzxpv3yM-Rp-bwQJpChZL4aLwNHIs68efDvoU-duN8Zk7e48OfHSp-TaUn3Qpl23L8stg2lnpjxjaMbP1x53DHXgNC1_nzNUkhvlhe0svMwBk",
+  "version": 650
 }
